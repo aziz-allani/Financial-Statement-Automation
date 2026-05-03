@@ -1,71 +1,43 @@
 # 📊 Financial Statement Automation System
 
-## Description
+## 📝 Description
 
-The Financial Statement Automation System is a simple application designed to extract important financial information from PDF statements automatically.  
-The main goal is to reduce manual work by reading the PDF, extracting text with OCR, and identifying key financial values such as:
+The **Financial Statement Automation System** is a web-based application designed to extract, process, and classify financial data from PDF reports.
 
-- Total Assets  
-- Total Liabilities  
-- Equity  
-- Cash  
-- Obligations  
+It leverages **OCR (Optical Character Recognition)** and **AI-based techniques** to convert unstructured financial statements into structured **JSON data**.
 
-The system uses Python for processing and OCR for reading scanned or non-editable PDFs.
+The application is built using **Django** for the backend and **MongoDB** for data storage.
 
 ---
 
-## Features
+## 🚀 Features
 
-- 📄 **PDF Upload**: Allows uploading financial statements in PDF format  
-- 🔎 **Automatic Data Extraction**: Uses OCR and text-processing to read and extract numbers  
-- 🧹 **Text Cleaning**: Removes noise and formats the text for easier processing  
-- 📁 **Structured Output**: Extracted data is returned in a clean JSON or dictionary format  
-- 🗂 **Organized Project Structure**: Processing modules are separated for clarity
+* 📄 **PDF Upload**
+  Upload financial reports in PDF format through a simple web interface.
 
----
+* 🤖 **Automated Data Extraction**
+  Extract financial data using OCR and machine learning models.
 
-## Technologies Used
+* 🧾 **JSON Data Conversion**
+  Convert extracted data into structured JSON format.
 
-- **Python**
-- **OCR**: Tesseract or PaddleOCR
-- **pdf2image / PyPDF2**: PDF handling
-- **Regex**: text cleaning and pattern extraction
-- **Django** (basic interface for uploading and processing)
+* 🔍 **Search & Filter**
+  Easily search and filter processed financial data.
 
----
-
-## How It Works (Simple Overview)
-
-1. The system receives a PDF file  
-2. Converts each page to an image  
-3. OCR extracts the raw text  
-4. Regex and processing functions clean the extracted text  
-5. Key financial indicators are detected  
-6. Results are returned as structured JSON or displayed to the user
+* 📥 **Download & Delete**
+  Download extracted JSON files or remove them from the system.
 
 ---
 
-## Project Structure
+## 🛠️ Technologies Used
+
+* ⚙️ **Backend:** Django (Python)
+* 👁️ **OCR:** Tesseract OCR / PaddleOCR
+* 🧠 **AI Models:** TensorFlow / PyTorch
+* 🗄️ **Database:** MongoDB
 
 
----
+## 👨‍💻 Author
 
-## Example Output
+**Mohamed Aziz Allani**
 
-
----
-
-## What I Learned
-
-- How OCR works on scanned financial documents  
-- Cleaning unstructured text  
-- Extracting numeric values from financial reports  
-- Organizing a Python/Django project  
-- Automating manual data-entry tasks
-
----
-
-## License
-
-MIT License
